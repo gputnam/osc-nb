@@ -1,0 +1,14 @@
+jupyterlab
+notebook
+numpy
+matplotlib
+scipy
+pandas
+nbstripout
+tqdm
+ipywidgets
+dill
+tables
+h5py
+emcee
+corner
